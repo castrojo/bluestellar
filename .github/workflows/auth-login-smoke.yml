@@ -207,7 +207,7 @@ jobs:
       # ── 8. Alert on failure ──────────────────────────────────────
       - name: Create issue on failure
         if: failure()
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         with:
           script: |
             const title = `Auth login smoke test failed — OAuth login contract may be broken`;
